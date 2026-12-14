@@ -1,6 +1,6 @@
 # updateproof
 
-****「这个更新是谁发的、签名和上次一致吗？」updateproof 对同一 kit 的 before/after 发布者、签名算法、签名值做逐字段 diff，把静默换签名的更新钉出来。**** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
+**「这个更新是谁发的、签名和上次一致吗？」updateproof 对同一 kit 的 before/after 发布者、签名算法、签名值做逐字段 diff，把静默换签名的更新钉出来。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
 
