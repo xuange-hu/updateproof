@@ -1,0 +1,7 @@
+{
+  "kit": "agent-kit",
+  "signer": "team-a",
+  "signature": "sha256:aaa",
+  "alg": "ed25519",
+  "source": "github.com/org/agent-kit"
+}

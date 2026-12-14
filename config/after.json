@@ -1,0 +1,7 @@
+{
+  "kit": "agent-kit",
+  "signer": "attacker",
+  "signature": null,
+  "alg": "md5",
+  "source": "github.com/fork/agent-kit"
+}
