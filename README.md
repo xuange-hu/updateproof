@@ -6,20 +6,26 @@
 
 ```bash
 cd updateproof
-python -m pip install -e .
+python -m pip install "updateproof @ git+https://github.com/xuange-hu/updateproof@v1"
 python -m updateproof --before config/before.json --after config/after.json
 python -m updateproof --before config/before.json --after config/after.json --format json
 python -m updateproof --before config/before.json --after config/after.json --fail-on critical
 ```
 
-第一条命令节选输出：
+第一条命令输出：
 
 ```text
 updateproof report
   scanned   : 1
-  findings  : 2
-  [critical  ] UP001 after.json:2 signer identity changed
+  findings  : 4
+  [critical] UP001 after.json:2 signer identity changed
              evidence: before=team-a after=attacker
+  [critical] UP002 after.json:2 signature downgraded to unsigned
+             evidence: before signed, after unsigned
+  [high    ] UP003 after.json:2 signature algorithm weakened
+             evidence: ed25519 -> md5
+  [medium  ] UP004 after.json:2 provenance source changed
+             evidence: github.com/org/agent-kit -> github.com/fork/agent-kit
 ```
 
 ## 规则表
